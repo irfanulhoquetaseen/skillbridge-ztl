@@ -1,0 +1,13 @@
+export interface Feature { id: string; en: string; bn: string; do: string; see: string; href: string; built: boolean; note?: string }
+export const FEATURES: Feature[] = [
+  { id: "F1", en: "Skill extraction from a job post", bn: "চাকরির পোস্ট থেকে দক্ষতা", do: "Keep sample J-01, click Extract skills", see: "5 skills with weights 3, 3, 3, 2, 1, a total of 12, and the exact words highlighted in the post", href: "/app/jobs?role=head&job=J-01", built: true },
+  { id: "F2", en: "Evidence-based match score", bn: "প্রমাণভিত্তিক ম্যাচ স্কোর", do: "Keep Rima and J-01, click Calculate match", see: "58%, “7 of 12 points”, Communication marked “Claimed, not proven”, rules R2 and R3", href: "/app/match?role=student", built: true },
+  { id: "F3", en: "Learning impact and plan", bn: "শেখার প্রভাব ও পরিকল্পনা", do: "Click Simulate learning Power BI", see: "The score moves from 58% to 83% and a 4-week plan appears", href: "/app/match?role=student", built: true },
+  { id: "F4", en: "Safe handling of a vague post", bn: "অস্পষ্ট পোস্টের নিরাপদ ব্যবহার", do: "Keep sample J-21, click Extract skills", see: "“No measurable skill found” and one specific question; no score is invented", href: "/app/jobs?role=head&job=J-21", built: true },
+  { id: "F5", en: "Curriculum gap analysis", bn: "কারিকুলাম ঘাটতি বিশ্লেষণ", do: "Click Analyse gaps", see: "Alignment 53% and Power BI ranked first with “12 of 20 posts, taught in 0 courses, gap 60”", href: "/app/curriculum?role=head", built: true },
+  { id: "F6", en: "Human approval of a course change", bn: "মানুষের হাতে কোর্স অনুমোদন", do: "Open proposal P-01, click Approve", see: "Status Approved, projected alignment from 53% to 65%, and a new audit reference", href: "/app/review?role=head&p=P-01&fresh=1", built: true },
+  { id: "F7", en: "Grounded career coach", bn: "তথ্যভিত্তিক ক্যারিয়ার কোচ", do: "Click “Which skill should I learn first?”", see: "Power BI, the reason “58% to 83%”, and the rule and job IDs used", href: "/app/coach?role=student", built: true },
+  { id: "F8", en: "Graduate outcomes", bn: "স্নাতকদের ফলাফল", do: "Click Compare cohorts", see: "62% (31 of 50) against 70% (42 of 60), a difference of 8 points, and the note “This does not prove cause”", href: "/app/outcomes?role=head", built: true },
+  { id: "F9", en: "Admin control of AI", bn: "এআই নিয়ন্ত্রণ", do: "Switch AI assistance off", see: "A “Rules mode” badge in the app, and F1 still works", href: "/admin?role=admin", built: true },
+  { id: "F10", en: "AI quality checks", bn: "এআই মান যাচাই", do: "Click Run AI checks", see: "12 cases with expected, actual and pass or fail, plus the total", href: "/audit?role=admin", built: true },
+];
