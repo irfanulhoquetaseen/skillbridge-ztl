@@ -10,7 +10,7 @@ const BOXES = [
   { x: 10, t: "A Job Reader", k: "Model", stroke: "#10233F" },
   { x: 180, t: "E Checker", k: "Code", stroke: "#10233F" },
   { x: 350, t: "B Gap Analyst", k: "Code", stroke: "#10233F" },
-  { x: 520, t: "C Curriculum Drafter", k: "Model", stroke: "#10233F" },
+  { x: 520, t: "C Curriculum Drafter", k: "Template today", stroke: "#10233F" },
   { x: 690, t: "E Checker", k: "Code", stroke: "#10233F" },
   { x: 860, t: "Human review", k: "Person", stroke: "#1F4FD8" },
 ];
@@ -48,7 +48,7 @@ export default function Page() {
                 ))}
                 <rect x="180" y="130" width={W} height={H} rx="10" fill="#FFFFFF" stroke="#10233F" strokeWidth="2" />
                 <text x="255" y="156" textAnchor="middle" fontSize="14" fontWeight="600" fill="#10233F">D Career Coach</text>
-                <text x="255" y="176" textAnchor="middle" fontSize="14" fill="#4A5B73">Model</text>
+                <text x="255" y="176" textAnchor="middle" fontSize="14" fill="#4A5B73">Template today</text>
                 <line x1="255" y1="130" x2="255" y2="104" stroke="#10233F" strokeWidth="2" markerEnd="url(#arr)" />
                 <text x="345" y="158" fontSize="14" fill="#4A5B73">Every answer passes E</text>
               </svg>
