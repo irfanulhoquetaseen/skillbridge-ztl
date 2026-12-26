@@ -1,1 +1,10 @@
-[{"test":"Release checks","result":"Not tested","when":"Not run yet"}]
+[
+ {"test":"Unit tests: worked examples, rules, exceptions, roles, seed counts","result":"26 of 26 pass","when":"Local, 26 Dec 2026, 17:47 Dhaka time"},
+ {"test":"F1 to F10 in a fresh browser","result":"10 of 10 pass","when":"Live site, 26 Dec 2026, 17:49 Dhaka time"},
+ {"test":"21 routes at 1440px and 360px: status, heading, title, no sideways scroll, no console errors","result":"21 of 21 pass","when":"Live site, 26 Dec 2026, 17:49 Dhaka time"},
+ {"test":"F10 labelled posts in Rules mode","result":"11 of 12 pass","when":"Live site, 26 Dec 2026, 17:49 Dhaka time"},
+ {"test":"API rejects wrong input (400) and a large body (413)","result":"Pass","when":"Live site, 26 Dec 2026, 17:49 Dhaka time"},
+ {"test":"Live AI job reader","result":"Not tested","when":"No AI key on this server"},
+ {"test":"API request limit per minute","result":"Not tested","when":"Active only with an AI key"},
+ {"test":"Screen reader use and measured colour contrast","result":"Not tested","when":"Planned"}
+]
